@@ -1,0 +1,10 @@
+[project]
+name = "cs221-2025"
+version = "0.1.0"
+description = "CS221 2025 Python project"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "einops>=0.8.2",
+    "numpy>=2.5.5",
+]
